@@ -110,7 +110,6 @@ export const handleLogin = (email, password) => async dispatch => {
     if (res) {
       if (res.data.statusCode === 0) {
         const {token, data} = res.data;
-        console.log('token', token);
         await AsyncStorage.setItem('user_token', token);
         // console.log('User Data', data);
         return dispatch({
